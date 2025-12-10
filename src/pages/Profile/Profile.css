@@ -1,0 +1,185 @@
+/* ------------------------------
+   MAIN PROFILE WRAPPER
+--------------------------------*/
+.user-details {
+    width: 100%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: "Inter", sans-serif;
+    color: #222;
+}
+
+/* ------------------------------
+   PROFILE HEADER
+--------------------------------*/
+.profile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #fff;
+    padding: 40px 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+/* PROFILE PICTURE */
+.profile-picture {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #eee;
+    margin-bottom: 20px;
+}
+
+/* USER NAME */
+.name {
+    font-size: 28px;
+    margin-bottom: 6px;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* EMAIL & BIO */
+.user-email {
+    color: #666;
+    font-size: 15px;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.user-bio {
+    text-align: center;
+    max-width: 500px;
+    margin: 12px 0 10px;
+    color: #444;
+    font-size: 16px;
+}
+
+/* PROFILE STATS */
+.num-posts,
+.num-followers,
+.num-following,
+.joined-on {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+}
+
+/* ------------------------------
+   BUTTONS
+--------------------------------*/
+.change-profile-pic,
+.logout-button,
+.save-profile-btn,
+.cancel-profile-btn
+{
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.change-profile-pic:hover,
+.save-profile-btn:hover,
+.cancel-profile-btn:hover,
+.logout-button:hover
+{
+    transform: translateY(-2px);
+}
+
+/* CHANGE PROFILE PIC */
+.change-profile-pic {
+    background: #007bff;
+    color: white;
+}
+.change-profile-pic:hover {
+    background: #0069d9;
+}
+
+/* SAVE & CANCEL BUTTONS */
+.profile-pic-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.save-profile-btn {
+    background: #28a745;
+    color: white;
+}
+.save-profile-btn:hover {
+    background: #218838;
+}
+
+.cancel-profile-btn {
+    background: #e0e0e0;
+    color: #333;
+}
+.cancel-profile-btn:hover {
+    background: #d6d6d6;
+}
+
+/* LOGOUT BUTTON */
+.logout-button {
+    background: #ff4d4d;
+    color: white;
+    margin-top: 16px;
+}
+.logout-button:hover {
+    background: #e04343;
+}
+
+/* POSTS CONTAINER */
+.posts-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto 0;
+    padding: 0 20px;
+    font-family: "Inter", sans-serif;
+}
+
+/* POST HEADING */
+.posts-heading {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* CREATE POST BUTTON */
+.create-post-btn {
+    display: block;
+    max-width: 300px;
+    margin: 20px auto 0;
+    background: #222;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+.create-post-btn:hover {
+    background: #444;
+    transform: translateY(-2px);
+}
+
+.posts-heading {
+  margin: 0;             /* Remove default margin */
+  padding-bottom: 8px;   /* Space between heading and line */
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.posts-divider {
+  border: none;          /* Remove default hr styling */
+  height: 1px;           /* Thin line */
+  background-color: #ccc; /* Light gray line */
+  margin: 0;    /* Space below the line before posts */
+  width: 100%;
+}

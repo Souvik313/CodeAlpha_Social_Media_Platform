@@ -1,0 +1,119 @@
+/* --- Container Layout --- */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f2f5;
+  padding: 20px;
+}
+
+/* --- Form Card --- */
+.auth-form {
+  width: 100%;
+  max-width: 380px;
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f2937;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* --- Labels --- */
+.auth-form label {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  color: #374151;
+  font-weight: 500;
+}
+
+/* --- Input Fields --- */
+.auth-form input {
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  background: #f9fafb;
+  transition: 0.25s ease;
+}
+
+.auth-form input:focus {
+  border-color: #2563eb;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  outline: none;
+}
+
+/* --- Submit Button --- */
+.auth-form button {
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-top: 10px;
+}
+
+.auth-form button:hover {
+  background: #1d4ed8;
+}
+
+.auth-form button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* --- Error & Success Messages --- */
+.auth-error {
+  background: #fee2e2;
+  padding: 10px;
+  border-radius: 10px;
+  color: #b91c1c;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.auth-success {
+  background: #d1fae5;
+  padding: 10px;
+  border-radius: 10px;
+  color: #065f46;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* --- Switch Auth Link --- */
+.switch-auth {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.switch-auth span {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.switch-auth span:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}

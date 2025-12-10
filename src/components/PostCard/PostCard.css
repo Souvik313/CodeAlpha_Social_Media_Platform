@@ -1,0 +1,492 @@
+/* =============================
+      POSTCARD / MAIN LAYOUT
+============================= */
+
+/* Entire page wrapper */
+.post-card-container {
+    display: flex;
+    justify-content: center;
+    padding: 24px 0;
+    background: #f1f1f1;
+}
+.post-card-container a{
+    text-decoration: none;
+}
+
+.post-container {
+    width: 860px;
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* Media (image/video/iframe) */
+.media-wrapper img,
+.media-wrapper video,
+.media-wrapper iframe {
+    width: 100%;
+    max-height: 480px;
+    border-radius: 12px;
+    object-fit: cover;
+    background: #000;
+    margin-bottom: 18px;
+}
+
+/* Post text */
+.post-content {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    line-height: 1.5;
+    color: #0f0f0f;
+}
+
+/* Meta section like YouTube */
+.post-meta {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+/* Creator block */
+.creator-block {
+    display: flex;
+    flex-direction: column;
+    margin-right: auto;
+}
+
+.creator {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0f0f0f;
+}
+
+.followers {
+    font-size: 13px;
+    color: #606060;
+    margin-top: 2px;
+}
+
+/* Follow button */
+.follow-btn {
+    padding: 7px 16px;
+    border: none;
+    background: #000;
+    color: #fff;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.follow-btn:hover {
+    opacity: 0.85;
+}
+
+/* Like / Dislike icons */
+.like,
+.dislike {
+    width: 22px;
+    cursor: pointer;
+}
+
+.num-likes,
+.numDislikes {
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+/* Save Post */
+.save-post {
+    margin-left: auto;
+    font-size: 14px;
+    color: #065fd4;
+    cursor: pointer;
+}
+
+.save-post:hover {
+    text-decoration: underline;
+}
+
+/* =============================
+         COMMENTS SECTION
+============================= */
+
+.comments-section {
+    margin-top: 24px;
+}
+
+.comments-section h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+/* --- COMMENT INPUT (YouTube Style) --- */
+.add-comment {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.add-comment > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.add-comment input {
+    flex: 1;
+    padding: 10px 14px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    font-size: 15px;
+    background: transparent;
+}
+
+.add-comment input:focus {
+    border-bottom: 2px solid #065fd4;
+}
+
+.post-comment-btn,
+.cancel-comment-btn {
+    padding: 7px 16px;
+    border-radius: 18px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.post-comment-btn {
+    background: #065fd4;
+    color: #fff;
+}
+
+.cancel-comment-btn {
+    background: #e9e9e9;
+    color: #444;
+}
+
+/* Comments list */
+.comment-list {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---- SINGLE COMMENT ---- */
+.comment-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e9e9e9;
+}
+
+/* Avatar */
+.commenter-image {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Right side */
+.comment-body {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start;     /* 🔥 FIX: forces text to left */
+}
+
+/* Username + date row */
+.comment-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+/* Username */
+.comment-user {
+    font-weight: 600;
+    font-size: 14px;
+    color: #0f0f0f;
+}
+
+/* Date */
+.comment-date {
+    font-size: 12px;
+    color: #606060;
+}
+
+/* Comment text */
+.comment-text {
+    margin-top: 3px;
+    font-size: 14px;
+    color: #0f0f0f;
+    width: 100%;                 /* 🔥 FIX: ensures full width */
+    text-align: left;            /* 🔥 FIX: no centering */
+    line-height: 1.4;
+}
+
+/* Actions row */
+.comment-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+
+.like-comment,
+.dislike-comment {
+    width: 17px;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.like-comment:hover,
+.dislike-comment:hover {
+    opacity: 1;
+}
+
+.numLikes,
+.numDislikes {
+    font-size: 13px;
+    color: #0f0f0f;
+}
+
+
+
+.follow-btn {
+    display: inline-flex;           /* Align text + icon */
+    align-items: center;            
+    gap: 6px;                       /* Space between icon and text */
+    padding: 8px 16px;              
+    border: none;                   
+    border-radius: 20px;            
+    font-size: 14px;                
+    font-weight: 500;               
+    cursor: pointer;                
+    transition: all 0.2s ease-in-out;
+    color: white;                   
+    background-color: #1da1f2;      /* Blue for Follow */
+}
+
+.follow-btn img {
+    width: 16px;
+    height: 16px;
+}
+
+.follow-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.follow-btn.following {
+    background-color: #4caf50;      /* Green when following */
+}
+
+.follow-btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.follow-dropdown {
+    position: absolute;
+    top: 45px; 
+    right: 0;
+    background: white;
+    border-radius: 8px;
+    padding: 8px 0;
+    width: 140px;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+    z-index: 999;
+
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 0.15s ease-in-out;
+}
+
+.unfollow-btn {
+    width: 100%;
+    background: none;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+    text-align: left;
+    font-size: 15px;
+    color: #d9534f;
+    cursor: pointer;
+    transition: background 0.15s ease-in-out;
+}
+
+.unfollow-btn:hover {
+    background: rgba(255, 0, 0, 0.08);
+}
+
+.creator-pic{
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.three-dots{
+    width: 30px;
+    background-color: rgb(193, 193, 193);
+    border: none;
+    border-radius: 50%;
+    padding: 8px;
+}
+
+.three-dots:hover{
+    background-color: grey;
+    cursor: pointer;
+}
+
+/* Wrapper for positioning the menu */
+.post-options {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown button (Save post) */
+.save-post {
+  position: absolute;
+  top: 28px;        /* places menu below icon */
+  right: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  z-index: 10;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.save-post:hover {
+  background-color: #f3f3f3;
+}
+.delete-comment {
+    background: #ff4d4f; /* soft red */
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.delete-comment:hover {
+    background: #ff1f1f;
+    transform: translateY(-1px);
+}
+
+.delete-comment:active {
+    background: #d60000;
+    transform: translateY(0);
+}
+.reply-btn {
+    background: transparent;
+    color: #2f7bff;       /* soft blue */
+    border: none;
+    padding: 4px 10px;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+.reply-btn:hover {
+    background: rgba(47, 123, 255, 0.1);
+    color: #1b63e0;
+}
+
+.reply-btn:active {
+    background: rgba(47, 123, 255, 0.2);
+}
+
+/* --- REPLY WRAPPER (YouTube accurate) --- */
+.reply-matter {
+    margin-top: 8px;
+    margin-left: 52px;        /* EXACT YouTube indentation for nested comments */
+    padding: 0;
+    background: transparent;
+    border: none;
+    animation: fadeIn 0.2s ease;
+}
+
+/* --- REPLY INPUT --- */
+.reply-form {
+    margin-bottom: 8px;
+}
+
+.reply-input {
+    width: 92%;               /* YT uses slightly wider width */
+    padding: 6px 4px;
+    font-size: 14px;
+    border: none;
+    border-bottom: 1px solid #d3d3d3;
+    outline: none;
+    background: transparent;
+}
+
+.reply-input:focus {
+    border-bottom: 2px solid #065fd4;   /* YouTube comment blue */
+}
+
+
+/* --- REMOVE heading (YouTube does NOT show this) --- */
+.repies-heading {
+    display: none;
+}
+
+/* --- REPLIES CONTAINER (flat thread, like YouTube) --- */
+.replies-container {
+    margin-top: 4px;
+}
+
+/* --- INDIVIDUAL REPLY (mini YouTube comment look) --- */
+.single-reply {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 6px 0;
+    border: none;                 /* YouTube has NO border between replies */
+}
+
+/* Reply avatar size (YouTube reply avatars are smaller) */
+.single-reply img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Reply text block */
+.single-reply p {
+    margin: 0;
+    font-size: 13.5px;
+    color: #0f0f0f;
+    line-height: 1.32;
+}
+
+/* Optional mini username + text layout */
+.single-reply .reply-username {
+    font-weight: 600;
+    font-size: 13.5px;
+    margin-right: 6px;
+}
+
+.single-reply .reply-text {
+    font-weight: 400;
+}

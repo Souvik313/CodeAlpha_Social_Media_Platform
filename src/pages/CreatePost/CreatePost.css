@@ -1,0 +1,130 @@
+.create-post-container {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e6e9ee;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(20, 30, 50, 0.06);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",Arial;
+  color: #1f2937;
+}
+
+.create-post-container h2 {
+  margin: 0 0 14px 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.success-msg {
+  margin: 8px 0 14px 0;
+  padding: 8px 12px;
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.create-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.caption-input {
+  width: 100%;
+  min-height: 110px;
+  padding: 12px;
+  resize: vertical;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  outline: none;
+  transition: border-color 120ms ease;
+}
+
+.caption-input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.08);
+}
+
+.file-input {
+  padding: 10px 12px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  background: #fbfdff;
+  cursor: pointer;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.file-input::-webkit-file-upload-button {
+  visibility: hidden;
+}
+
+.file-input::before {
+  content: "Choose file";
+  display: inline-block;
+  background: #f1f5f9;
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin-right: 10px;
+  color: #0f172a;
+  font-size: 0.9rem;
+}
+
+.create-post-form button[type="submit"] {
+  align-self: flex-start;
+  background: linear-gradient(180deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+  padding: 10px 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
+}
+
+.create-post-form button[type="submit"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.14);
+}
+
+.create-post-form button[disabled] {
+  opacity: 0.65;
+  cursor: default;
+  transform: none;
+  box-shadow: none;
+}
+
+.media-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid #e6edf3;
+  margin-top: 6px;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .create-post-container {
+    margin: 12px;
+    padding: 14px;
+  }
+
+  .caption-input {
+    min-height: 90px;
+  }
+
+  .create-post-form button[type="submit"] {
+    width: 100%;
+    text-align: center;
+  }
+}
